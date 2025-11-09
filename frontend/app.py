@@ -3003,7 +3003,8 @@ def create_app():
                     btn_vip_generate_point = gr.Button("POINT ERSTELLEN", variant="primary")
 
                 with gr.Row(visible=True) as row_vip_settings:
-                    vip_settings_dropdown=gr.Dropdown(defaults_frontend['vip_models'], label="Stil", info="Wähle einen Stil")
+                    vip_settings_dropdown=gr.Dropdown(defaults_frontend['vip_models'], label="Stil", interactive=False)
+                    vip_settings_radio=gr.Radio(defaults_frontend['vip_models'], label="Stil", info="Wähle einen Stil")
                     vip_settings_text = gr.Textbox(value="",visible=True)
                     
                 with gr.Row(visible=True) as row_vip_settings_oil:
